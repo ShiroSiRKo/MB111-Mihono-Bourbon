@@ -1,4 +1,4 @@
-# 美浦波旁印象涂装 #111 · Audi R8 LMS GT3 Evo II | R6
+# 美浦波旁印象涂装 #111 · Audi R8 LMS GT3 Evo II | R6W · 白色轮毂 / White wheels
 
 ![Mihono Bourbon #111](hero.jpg)
 
@@ -19,11 +19,11 @@ Inspired by Mihono Bourbon from *Umamusume: Pretty Derby*, this #111 Audi R8 LMS
 
 ![前轮眉 / Front wheel arch](rubber.jpg)
 
-R6 · 12 幅实模渲染 / 12 renders of the R6 model
+R6W · 12 幅实模渲染 / 12 renders of the R6W model
 
 ## 制作与来源 / Credits
 
-- **涂装与适配 / Livery and adaptation** — ShiroSiRKo · MB111 R6
+- **涂装与适配 / Livery and adaptation** — ShiroSiRKo · MB111 R6W
 - **底模来源 / Model source** — [Audi R8 LMS Evo II GT3 (Assetto Corsa)](https://sketchfab.com/3d-models/audi-r8-lms-evo-ii-gt3-assetto-corsa-0411a36baae14df4aca79f802fa6dd9d) · Sketchfab 上传者 / uploader **Ege**
 - **设计灵感 / Inspiration** — 美浦波旁 · Mihono Bourbon, *Umamusume: Pretty Derby*
 
@@ -31,7 +31,7 @@ R6 · 12 幅实模渲染 / 12 renders of the R6 model
 
 Ege describes the source as an export from Assetto Corsa and credits Audi Sport and the respective creators for the original model and livery. The listing displays “CC Attribution” and separately states “Non-commercial use only.”
 
-ShiroSiRKo 对车身涂装、漆面材质和前后窗贴花进行了重新设计，增加独立的 111 号牌，并适配到 R8 LMS GT3 Evo II 车身。R6 增加独立的 4K 赞助商贴花，重绘了部分品牌字标。创作过程中使用了 AI 辅助。
+ShiroSiRKo 对车身涂装、漆面材质和前后窗贴花进行了重新设计，增加独立的 111 号牌，并适配到 R8 LMS GT3 Evo II 车身。R6W 将四只轮毂改为白色，保留蓝色中央锁止螺母和独立的 4K 赞助商贴花。创作过程中使用了 AI 辅助。
 
 Changes by ShiroSiRKo include the livery, paint materials, window graphics, separate #111 number panels and adaptation to the R8 LMS GT3 Evo II body. AI tools assisted the design and production process.
 
